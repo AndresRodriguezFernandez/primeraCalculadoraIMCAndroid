@@ -24,4 +24,5 @@ dependencyResolutionManagement {
 
 rootProject.name = "calculadoraIMC"
 include(":app")
- 
+include(":mostrarnombre")
+include(":myapplication")
